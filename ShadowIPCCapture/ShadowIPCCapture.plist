@@ -1,1 +1,1 @@
-{ Filter = { Bundles = ("com.shadowtech.ShadowHelper"); }; }
+{ Filter = { Bundles = ("com.apple.springboard", "com.shadowtech.ShadowHelper", "com.shadowtech.ShadowServer", "com.shadowtech.ShadowTech"); }; }

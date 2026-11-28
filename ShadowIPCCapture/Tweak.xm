@@ -13,6 +13,8 @@ static void Capture(id center, NSString *name, NSDictionary *info) {
         }
         NSDictionary *entry = @{
             @"time": @([[NSDate date] timeIntervalSince1970]),
+            @"proc": [[NSProcessInfo processInfo] processName] ?: @"",
+            @"pid": @([[NSProcessInfo processInfo] processIdentifier]),
             @"center": centerDesc ?: @"",
             @"message": name ?: @"",
             @"userInfo": info ?: @{}
