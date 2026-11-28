@@ -1,4 +1,4 @@
-#import <UIKit/UIKit.h>
+﻿#import <UIKit/UIKit.h>
 #import <dlfcn.h>
 
 // ShadowCP - move the Shadow Tech "RSS" folder between the two locations that actually exist on
@@ -152,7 +152,6 @@ static BOOL CopyTree(NSString *src, NSString *dst, NSError **err) {
 }
 
 - (NSString *)describeState {
-    NSFileManager *fm = [NSFileManager defaultManager];
     NSString *shadow = Existing(kShadowRSS, kShadowRSSAlt);
     NSString *media = Existing(kMediaRSS, kMediaRSSAlt);
     NSMutableString *s = [NSMutableString string];
