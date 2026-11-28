@@ -1,1 +1,1 @@
-{ Filter = { Executables = ("ShadowServer", "ShadowHelper", "SpringBoard", "ShadowTech"); }; }
+{ Filter = { Executables = ("ShadowServer", "shadowjob", "ShadowHelper", "SpringBoard"); }; }
